@@ -47,14 +47,11 @@ Then, add the package to the `dependencies` section. For instance...
 [Booth](https://nyanmamu.booth.pm/)
 
 ## EZUtilsパッケージマネージャーから
-If an EZUtils tool has been installed before, then EZUtils Package Manager was also likely installed, which can be found and opened from the EZUtils menu. Select the version of the package you would like to install, and click the Install button.
-
 もしEZUtilsのツールがインストールされたことがある場合、EZUtilsパッケージマネージャーはすでにインストールされているはずです。EZUtilsのメニューからEZUtilsパッケージマネージャーを開けて、インストールしたいバージョンを選択してインストールボタンをクリックすると、パッケージがインストールします。
 
 TODO: image
 
 ## Manual
-Locate the intended package and version from [the package list](https://dev.azure.com/timiz0r/EZUtils/_artifacts/feed/EZUtils). 
 [パッケージ一覧から](https://dev.azure.com/timiz0r/EZUtils/_artifacts/feed/EZUtils)目的のパッケージとバージョンを探してください。
 
 Windowsで、UnityプロジェクトのPackagesのフォルダを開けて、 メモ帳などのテキストエディタであのフォルダにあるmanifest.jsonのファイルを開けます。
