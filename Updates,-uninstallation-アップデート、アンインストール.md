@@ -1,44 +1,46 @@
 # Updates, uninstallation
-## Via EZUtils Package Manager
-The easiest way to upgrade, downgrade, and uninstall a package is via `EZUtils Package Manager`,
-available if the package was installed via BOOTH.
+## Via VCC
+In order to update packages, the package feed may need to be selected in VCC.
+This is most easily done in the `Manage Project` page.
+Selecting repositories here selects the repository for all of VCC, not just the single project.  
+![selecting a repository](packagemanagement/select-a-repository.png)
 
-First, open `EZUtils Package Manager`, accessible via the `EZUtils` menu.
+When selected, updating and removing is done in the `Manage Project` page in VCC.  
+![update, remove packages](packagemanagement/update-remove-packages.png)
 
-For upgrades and downgrades, select the desired version and click the `Upgrade` or `Downgrade` button.
+## Old non-VCC versions
+Previous EZUtils tools' versions used a different package manager,
+and they must be updated in order to continue receiving updates via VCC.
 
-For uninstallation, simply click the `Uninstall` button.
+The easiest way to perform this update is to get an updated package [from BOOTH](https://nyanmamu.booth.pm/)
+and install that.
+Adding the package for a single tool will update all tools in the project,
+and this must be done once for each project.
+There is no need to add the package from BOOTH for each tool you wish to update.
 
-![open the EZUtils top menu item, open EZUtils Package Manager. from there, select a version to upgrade or downgrade, or simply uninstall.](packagemanagement/en/ezutils-package-manager-changever-uninstall.png)
-
-## Via Unity Package Manager
-Open Unity's built-in package manager by clicking the Package Manager item in the Window top menu.
-
-For upgrades and downgrades, the package version list can be shown by clicking the left triangle for the target package
-and clicking `See all versions`. Click the target version, followed by the install button.
-
-For uninstallation, click the package, followed by the remove button.
-
-![open the Window top menu, open the Package Manager, select a version to change to or remove.](Updates,-uninstallation-アップデート、アンインストール/upm-changever-uninstall.png)
+This can also be done manually by first removing every EZUtils package from the package manager,
+accessible from the top menu via `Window->Package Manager`.
+Then, in VCC, add `https://timiz0r.github.io/EZUtils/` as a user repository.
+Finally, add the desired packages back to the project in VCC.
 
 # アップデート、アンインストール
-## EZUtilsパッケージマネージャーで
-パッケージをアップグレード、ダウングレード、アンインストールする最も簡単な方法は、`EZUtilsパッケージマネージャーで`を利用することです。
+## VCCで
+バージョンを更新するには、リポジトリを選択する必要があります。
+リポジトリが追加される場合、バージョンの更新と別のパッケージのインストールするには、
+ユーザーはVCCで追加されたリポジトリを選択する必要があります。  
+![selecting a repository](packagemanagement/select-a-repository.png)
 
-まず、トップメニューからの`EZUtils`を開けて`EZUtilsパッケージマネージャーで`を開けてください。
+選択されている状態になったら、更新と削除はVCCの`Manage Project`ページで行われます。  
+![update, remove packages](packagemanagement/update-remove-packages.png)
 
-アップグレード、ダウングレードの場合は、目的のバージョンを選択して、`Upgrade`または`Downgrade`ボタンをクリックしてください。
+## 古いVCC対応していないバージョン
+以前のバージョンのツールは別のパッケージマネージャーで管理されていましたが、
+VCCで更新を継続できるようにするためにはアップデートする必要があります。
 
-アンインストールの場合は、 `Uninstall`のボタンをクリックしてください。
+最も簡単な方法は[BOOTHからのパッケージ](https://nyanmamu.booth.pm/)をインストールすることになります。
+１つのパッケージだけで、プロジェクトの全部のパッケージがアップデートされます。
+複数のパッケージをアップデートする必要がありませんが、
+各プロジェクトでアップデートする必要があります。
 
-![トップメニューからのEZUtilsを開いて, `EZUtils Package Manager`を開ける。 そして目的バージョンを選択してアップグレードかダウングレードしますか、アンインストールします。](packagemanagement/en/ezutils-package-manager-changever-uninstall.png)
-
-## Unity Package Managerで
-トップメニューの`Window`を開けて`Package Manager`をクリックしてください。
-
-アップグレード、ダウングレードの場合は、パッケージの左側をクリックして`See all versions`をクリックするとバージョン欄を開けることができます。
-目的のバージョンを選択してインストールボタンをクリックしてください。
-
-アンインストールの場合は、 パッケージを選択して`Remove`のボタンを押してください。
-
-![トップメニューからのWindowを開いて、Package Managerを開けて、そしてバージョンを変えたり解除したりすることです。](packagemanagement/en/upm-changever-uninstall.png)
+手動的な方法もあります。トップメニューからの`Window->Package Manager`で全部のEZUtilsのパッケージを削除して、
+VCCで`https://timiz0r.github.io/EZUtils/`のuser repositoryを追加して、VCCで必要なパッケージをインストールすることになります。
