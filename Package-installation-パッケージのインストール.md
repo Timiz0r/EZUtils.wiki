@@ -1,91 +1,38 @@
 # Installation
 ## Via booth.pm
-The easiest way to install a package is via the respective booth.pm page. Simply download and install the .unitypackage,
-which will automatically install both the intended tool and the package manager
-that can be used to update it in the future.
+The easiest way to install a package is via the [BOOTH](https://nyanmamu.booth.pm/).
+First, please ensure that the project is using `VRChat Package Resolver Tool` version `0.1.21` or greater.
+Simply download and install the .unitypackage　from BOOTH,
+which will automatically add a user package repository to VCC and install the package through that.
 
-[Booth](https://nyanmamu.booth.pm/)
-
-## Via EZUtils Package Manager
-If an EZUtils tool has been installed before, then `EZUtils Package Manager` was also likely installed,
-which can be found and opened from the `EZUtils` top menu. Select the version of the package you would like to install,
-and click the Install button.
-
-![open the EZUtils top menu item, open EZUtils Package Manager, select the package version, and click Install](packagemanagement/en/ezutils-package-manager-install.png)
+The repository will also need to be selected in VCC in order to update or install other packages in the feed.
+This is most easily done in the `Manage Project` page.
+Selecting repositories here selects the repository for all of VCC, not just the single project.  
+![selecting a repository](packagemanagement/select-a-repository.png)
 
 ## Manual
-Locate the intended package and version from [the package list](https://dev.azure.com/timiz0r/EZUtils/_artifacts/feed/EZUtils). 
+In VCC, add `https://timiz0r.github.io/EZUtils/` to the repositories.  
+![add repository](packagemanagement/add-a-repository.png)
 
-In Windows, navigate to the Unity project's Packages folder. Open the `manifest.json` file in a text editor such as Notepad.
-
-First, either add this `scopedRegistries` section, or add the scoped registry to the existing section.
-
-```json
-  "scopedRegistries": [
-    {
-      "name": "EZUtils",
-      "url": "https://pkgs.dev.azure.com/timiz0r/EZUtils/_packaging/EZUtils/npm/registry/",
-      "scopes": [
-        "com.timiz0r.ezutils"
-      ]
-    }
-  ]
-```
-
-Then, add the package to the `dependencies` section. For instance...
-
-```json
-{
-  "dependencies": {
-    "com.timiz0r.ezutils.ezfxlayer": "1.0.0"
-  }
-}
-```
+Then, in the `Manage Project` page, install the desired packages.  
+![add a package](packagemanagement/add-a-package.png)
 
 # インストール
 ## booth.pmから
-パッケージのインストールは、BOOTHからのパッケージで最も簡単な方法です。
+最も簡単な方法は[BOOTHからのパッケージ](https://nyanmamu.booth.pm/)をインストールすることになります。
+まず、プロジェクトの`VRChat Package Resolver Tool`がバージョン`0.1.21`以上を確認してください。
+BOOTHからパッケージをダウンロードしてインストールすると、VCCにuser package feedが追加されてプロジェクトにパッケージを追加されます。
 
-販売ページから.unitypackageをダウンロードして、インストールするだけです。
-そして、インストールしようとしているツールと今後アップデートするためのパッケージマネージャーが自動的にインストールされます。
+【注意】  
+リポジトリが追加される場合、バージョンの更新と別のパッケージのインストールするには、
+ユーザーはVCCで追加されたリポジトリを選択する必要があります。
+`Manage Project`のページで最も簡単にできます。
+ここでリポジトリを選択すると、単一のプロジェクトだけではなくて、VCC全体のリポジトリを選択します。  
+![selecting a repository](vpmunitypackage/select-a-repository.png)
 
-[Booth](https://nyanmamu.booth.pm/)
+## 手動方法
+VCCでリポジトリに`https://timiz0r.github.io/EZUtils/`を追加してください。  
+![add repository](packagemanagement/add-a-repository.png)
 
-## EZUtilsパッケージマネージャーから
-もしEZUtilsのツールがインストールされたことがある場合、EZUtilsパッケージマネージャーはすでにインストールされているはずです。
-トップメニューからのEZUtilsにある`EZUtils Package Manager`を開けて、
-目的のバージョンを選択してインストールボタンをクリックすると、
-パッケージがインストールします。
-
-![トップメニューからのEZUtilsを開いて, `EZUtils Package Manager`を開けて, 目的のバージョンを選択して, インストールボタンをクリックする](packagemanagement/en/ezutils-package-manager-install.png)
-
-## Manual
-[パッケージ一覧から](https://dev.azure.com/timiz0r/EZUtils/_artifacts/feed/EZUtils)目的のパッケージとバージョンを探してください。
-
-Windowsで、UnityプロジェクトのPackagesのフォルダを開けて、
-メモ帳などのテキストエディタであのフォルダにあるmanifest.jsonのファイルを開けます。
-
-まず、この`scopedRegistries`のセクションを追加するか、すでに既存しているセクションにこのスコープ付きレジストリを追加してください。
-例えば…
-
-```json
-  "scopedRegistries": [
-    {
-      "name": "EZUtils",
-      "url": "https://pkgs.dev.azure.com/timiz0r/EZUtils/_packaging/EZUtils/npm/registry/",
-      "scopes": [
-        "com.timiz0r.ezutils"
-      ]
-    }
-  ]
-```
-
-そして、`dependencies`のセクションにパッケージを追加してください。
-
-```json
-{
-  "dependencies": {
-    "com.timiz0r.ezutils.ezfxlayer": "1.0.0"
-  }
-}
-```
+そして、`Manage Project`のページでパッケージをインストールできます。  
+![add a package](packagemanagement/add-a-package.png)

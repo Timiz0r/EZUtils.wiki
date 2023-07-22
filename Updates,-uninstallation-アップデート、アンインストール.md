@@ -14,6 +14,7 @@ and they must be updated in order to continue receiving updates via VCC.
 
 The easiest way to perform this update is to get an updated package [from BOOTH](https://nyanmamu.booth.pm/)
 and install that.
+Also ensure that the project's `VRChat Package Resolver Tool` is version `0.1.21` or greater.
 Adding the package for a single tool will update all tools in the project,
 and this must be done once for each project.
 There is no need to add the package from BOOTH for each tool you wish to update.
@@ -38,6 +39,7 @@ Finally, add the desired packages back to the project in VCC.
 VCCで更新を継続できるようにするためにはアップデートする必要があります。
 
 最も簡単な方法は[BOOTHからのパッケージ](https://nyanmamu.booth.pm/)をインストールすることになります。
+プロジェクトの`VRChat Package Resolver Tool`がバージョン`0.1.21`以上を確認してください。
 １つのパッケージだけで、プロジェクトの全部のパッケージがアップデートされます。
 複数のパッケージをアップデートする必要がありませんが、
 各プロジェクトでアップデートする必要があります。
